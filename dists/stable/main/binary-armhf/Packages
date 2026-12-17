@@ -1,0 +1,81 @@
+Package: fdtp
+Architecture: armhf
+Version: 1.18-1
+Priority: optional
+Section: utils
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 11608
+Depends: libc6, libdrm2, libegl1, libexpat1, libgbm1, libgif7, libgles2, libjpeg62-turbo, libmupdf25.1, libpng16-16t64, libssl3t64, libuim8, libwebp7, libxcb1, zlib1g
+Recommends: zip, unzip, lhasa, dosfstools, libheif1, libheif-plugin-libde265
+Suggests: uim-mozc | uim-anthy, python3, python3-libgpiod, nftables
+Filename: pool/main/f/fdtp/fdtp_1.18-1_armhf.deb
+Size: 7021972
+MD5sum: f34860b7f441ba5f55904f6a4b0ef6dc
+SHA1: 948a553d39d76a36b3725bfd55d619acace1cc5a
+SHA256: 3407f2227782a3cdca426ab9fa2228941baedecdc9a2131ee4ebd16fb85b2554
+SHA512: b642dcfe513f002c03001832816fb97722b5f8e12a7d73653864654690213db3466e5f14598198db28dcc3df12a916b6f6bb7a288580215cdf87733bcfeb29dc
+Description: file manager in the style of FD 3.13, for the Pomera DM250
+ FDTP follows the screens and keys of FD 3.13, the file manager many
+ people used on the NEC PC-98. It runs on the DRM/KMS console and in an
+ X11 window. It has viewers for text, hex, PDF, docx, xlsx, csv, pptx and
+ images, a PDF menu, tar, zip and LHa archives, and a novel editor for
+ Japanese manuscripts.
+ .
+ fdtp-pomera-setup makes the optional settings for the King Jim Pomera
+ DM250 (Wi-Fi stabilization, internal memory mounting, RK818 PD hub charging
+ and CVE-2026-98432 mitigation).
+
+Package: fdtp
+Architecture: armhf
+Version: 1.19-1
+Priority: optional
+Section: utils
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 11512
+Depends: libc6, libdrm2, libegl1, libexpat1, libgbm1, libgif7, libgles2, libjpeg62-turbo, libmupdf25.1, libpng16-16t64, libssl3t64, libuim8, libwebp7, libxcb1, zlib1g
+Recommends: zip, unzip, lhasa, dosfstools, libheif1, libheif-plugin-libde265
+Suggests: uim-mozc | uim-anthy, python3
+Filename: pool/main/f/fdtp/fdtp_1.19-1_armhf.deb
+Size: 6982884
+MD5sum: f403fa609dea8121781549d55a699a1f
+SHA1: 4fefe68e585cbef535989d86c4a9ea1235ac6a71
+SHA256: 7dc557955521b2b466179c9626ade25df1015d16f3e873c5703aadb690747613
+SHA512: 6b8aa91801c4e88191a0234fec5a6857fbdce0c3868699f6b8d4c0ad62a2a25a16bb103c2b423746477028b1ad904e9e60e3acf83fa73df985588dfb7956db86
+Description: file manager in the style of FD 3.13, for the Pomera DM250
+ FDTP follows the screens and keys of FD 3.13, the file manager many
+ people used on the NEC PC-98. It runs on the DRM/KMS console and in an
+ X11 window. It has viewers for text, hex, PDF, docx, xlsx, csv, pptx and
+ images, a PDF menu, tar, zip and LHa archives, and a novel editor for
+ Japanese manuscripts.
+ .
+ fdtp-pomera-setup makes the optional settings for the King Jim Pomera
+ DM250 with pomera-kernel (Wi-Fi power saving, internal memory mounting,
+ the stock dictionaries).
+
+Package: fdtp
+Architecture: armhf
+Version: 1.20-1
+Priority: optional
+Section: utils
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 21972
+Depends: libc6, libdrm2, libegl1, libexpat1, libfreetype6, libgbm1, libgif7, libgles2, libharfbuzz0b, libjpeg62-turbo, libmupdf25.1, libpng16-16t64, libssl3t64, libuim8, libwebp7, libxcb1, zlib1g
+Recommends: zip, unzip, lhasa, dosfstools, libheif1, libheif-plugin-libde265, fonts-noto-cjk
+Suggests: uim-mozc | uim-anthy, python3
+Filename: pool/main/f/fdtp/fdtp_1.20-1_armhf.deb
+Size: 14040072
+MD5sum: 67c17f6db6604db4c2eede6ccf855adf
+SHA1: 2af89e6c14c0e3378e8951feead90d2388dfc651
+SHA256: 659b4d7990e8ba90bf49058964b76d2357be77af2ae6671e277b5ac80ca406aa
+SHA512: ead6aabccd4714757912014b81bf7dde74b86f284e0b4e9890e9624019b9ceedb5dfde7f143988d24e09aa366d75ed7584b506cc4d6d127b1b146c3a0e3f5dd8
+Description: file manager in the style of FD 3.13, for the Pomera DM250
+ FDTP follows the screens and keys of FD 3.13, the file manager many
+ people used on the NEC PC-98. It runs on the DRM/KMS console and in an
+ X11 window. It has viewers for text, hex, PDF, docx, xlsx, csv, pptx and
+ images, a PDF menu, tar, zip and LHa archives, and a novel editor for
+ Japanese manuscripts.
+ .
+ fdtp-pomera-setup makes the optional settings for the King Jim Pomera
+ DM250 with pomera-kernel (Wi-Fi power saving, internal memory mounting,
+ the stock dictionaries).
+

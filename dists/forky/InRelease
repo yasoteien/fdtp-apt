@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: armhf
+Codename: forky
+Components: main
+Date: Thu, 17 Dec 2026 13:37:12 +0000
+Description: FDTP for Debian 14 (forky) on the Pomera DM250
+Label: fdtp
+Origin: fdtp
+Suite: forky
+MD5Sum:
+ 1297a7d59ad286953de31c38d23ff664             4255 main/binary-armhf/Packages
+ 2ebec1de5d563cc05e4a6d31fc284074             1434 main/binary-armhf/Packages.gz
+ 088f5be5619e2472dad9827115b45445             1476 main/binary-armhf/Packages.xz
+SHA1:
+ 5f99eb546ffe3eb5e0291fa9e7634553eb3366b7             4255 main/binary-armhf/Packages
+ f4f3b6b7b1fd760653085452e230c7c14e5a3738             1434 main/binary-armhf/Packages.gz
+ be9a9ff746d52480b98473ebbcdfcf8882bbbb87             1476 main/binary-armhf/Packages.xz
+SHA256:
+ 939657e7e79abbdb9687d34029c3724a42a788c757e3a7b2cb5e9a59fef9cef3             4255 main/binary-armhf/Packages
+ b9c71be6fea15a2c5be8a42b525ef1082703eac850c5353b6628bc11dcff9368             1434 main/binary-armhf/Packages.gz
+ f97289113da3b4dd8a5c97141d5d22d63b88eb5689e12007f155fcfd4381f1d0             1476 main/binary-armhf/Packages.xz
+SHA512:
+ c408ae1d3bc57cf028238f074d9566822087f8e02c92e1e9f26ee52041871e6fbb1d61778a9cee0b8cd3ca8113e7854b25f31883f5eefc7b28fb865519f5713c             4255 main/binary-armhf/Packages
+ 1391e5d05c316362cce74e19cc0ecd2209dfaf4f064db07a7986e80b7df84d1605e3e46318ab8247db960d026cd48bc98a5175790f86884ed67d49bc9e0ad8d5             1434 main/binary-armhf/Packages.gz
+ b36c41f166ba5a05762e96318e68a122d961658601d018cd3f3d3ac24498691173e785594a9f6a458ed1dc655c7e80dce0f1165e214e30e5652e492bacfb3ffd             1476 main/binary-armhf/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTpswf69DWSOiLipxCRELMRbspUZwUCayPliAAKCRCRELMRbspU
+Z7O+AP9pJDc+Ra/eLi4cFsbuOloD5j7Bq5dxGdfQaAB7slvJrwD/RzGnMuvuqGpx
+Oa7jh6aQpwtsKbrVuD7GnjpqlQF8hQU=
+=1kgw
+-----END PGP SIGNATURE-----

@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: armhf
+Codename: stable
+Components: main
+Date: Thu, 17 Dec 2026 13:37:06 +0000
+Description: FDTP, a file manager in the style of FD 3.13, for the Pomera DM250
+Label: fdtp
+Origin: fdtp
+Suite: stable
+MD5Sum:
+ 560a5d6340c4f6106287f0e90a020546             4210 main/binary-armhf/Packages
+ 2fe07a49014155efbab010d5bd6a959f             1418 main/binary-armhf/Packages.gz
+ 4905ebb876b2764c9ea5819746d406d3             1468 main/binary-armhf/Packages.xz
+SHA1:
+ bc954274f5740e89f0954b25686c53c8f19eb8dc             4210 main/binary-armhf/Packages
+ 87ef55309abdfb02f66bfb13e140caf7213f0dbf             1418 main/binary-armhf/Packages.gz
+ 00037434a6234ea46372fa1933f2a3200a34aef0             1468 main/binary-armhf/Packages.xz
+SHA256:
+ a5bc5d6236c2b4173e3413de75d9a3b3db83ba425942cfbf36f548d3d36563f4             4210 main/binary-armhf/Packages
+ 6124ccd21e0e9582d215cb12c4729c7a879c7cf4b64fb2b9c9c00cc7f99d2c03             1418 main/binary-armhf/Packages.gz
+ 2bc2bc31c52c09fbf4792df7df14970bb2fd37d144dae983441a55afff38e9f5             1468 main/binary-armhf/Packages.xz
+SHA512:
+ 6ba8a2f56cb1b13a302a4b13054ad589217be6e848e7d88a0aad2cac2cbdf96f60af1180330963ee28f8c6ef2722ad525bba0a04cee6329aab3f5cc2809abc25             4210 main/binary-armhf/Packages
+ 6311d35ced9ebdbb2d3fa072f01df263a2eb69a91af541c2512c90cd80259521f4fc7b87f49a29fa0710be1d0346421ab9fc02777ce6a538b316bb1c4eed3bba             1418 main/binary-armhf/Packages.gz
+ 93e4af0f1f46c2cc6670159809de42eae90531c50675eab4af6c05958d4207d6f6af93bea80f3c5128bca58f62aed2b4f91c2cbc6f6141a342ae97c0d8f380b5             1468 main/binary-armhf/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTpswf69DWSOiLipxCRELMRbspUZwUCayPlggAKCRCRELMRbspU
+Z2FWAQC2R03yxCr1SDHbY3btTpMN11oau1NRbmjEsvVN9v9M3QEAmiGDWJlQ6fEl
+00cjiM0WBj7s6/eAyYJRcqaouF08sAE=
+=bACm
+-----END PGP SIGNATURE-----
