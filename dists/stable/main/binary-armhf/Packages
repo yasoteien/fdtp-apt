@@ -1,0 +1,81 @@
+Package: fdtp
+Architecture: armhf
+Version: 1.20-1
+Priority: optional
+Section: utils
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 21972
+Depends: libc6, libdrm2, libegl1, libexpat1, libfreetype6, libgbm1, libgif7, libgles2, libharfbuzz0b, libjpeg62-turbo, libmupdf25.1, libpng16-16t64, libssl3t64, libuim8, libwebp7, libxcb1, zlib1g
+Recommends: zip, unzip, lhasa, dosfstools, libheif1, libheif-plugin-libde265, fonts-noto-cjk
+Suggests: uim-mozc | uim-anthy, python3
+Filename: pool/main/f/fdtp/fdtp_1.20-1_armhf.deb
+Size: 14040072
+MD5sum: 67c17f6db6604db4c2eede6ccf855adf
+SHA1: 2af89e6c14c0e3378e8951feead90d2388dfc651
+SHA256: 659b4d7990e8ba90bf49058964b76d2357be77af2ae6671e277b5ac80ca406aa
+SHA512: ead6aabccd4714757912014b81bf7dde74b86f284e0b4e9890e9624019b9ceedb5dfde7f143988d24e09aa366d75ed7584b506cc4d6d127b1b146c3a0e3f5dd8
+Description: file manager in the style of FD 3.13, for the Pomera DM250
+ FDTP follows the screens and keys of FD 3.13, the file manager many
+ people used on the NEC PC-98. It runs on the DRM/KMS console and in an
+ X11 window. It has viewers for text, hex, PDF, docx, xlsx, csv, pptx and
+ images, a PDF menu, tar, zip and LHa archives, and a novel editor for
+ Japanese manuscripts.
+ .
+ fdtp-pomera-setup makes the optional settings for the King Jim Pomera
+ DM250 with pomera-kernel (Wi-Fi power saving, internal memory mounting,
+ the stock dictionaries).
+
+Package: fdtp
+Architecture: armhf
+Version: 1.21-1
+Priority: optional
+Section: utils
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 27216
+Depends: libc6, libdrm2, libegl1, libexpat1, libfreetype6, libgbm1, libgif7, libgles2, libharfbuzz0b, libjpeg62-turbo, libmupdf25.1, libpng16-16t64, libssl3t64, libuim8, libwebp7, libxcb1, zlib1g, open-jtalk, open-jtalk-mecab-naist-jdic, alsa-utils
+Recommends: zip, unzip, lhasa, dosfstools, libheif1, libheif-plugin-libde265, fonts-noto-cjk, pipewire-bin
+Suggests: uim-mozc | uim-anthy, python3
+Filename: pool/main/f/fdtp/fdtp_1.21-1_armhf.deb
+Size: 18158896
+MD5sum: 6cc69d62f75247bfc2486e74f3db2154
+SHA1: a6662f2b1f145c39f8501a855f597e99932283c5
+SHA256: 1f02d6143c65b43019c45a60861a69a252b7be01ed41c02824f7dd2d41d75dd1
+SHA512: 39d023bcf3060409cc70e7d146e8a581ab1d25178eafb789c9aface62446b34338f64b7362a62d9775cd2142c09908e4e912155c51cfa495b6df814364c4c111
+Description: file manager in the style of FD 3.13, for the Pomera DM250
+ FDTP follows the screens and keys of FD 3.13, the file manager many
+ people used on the NEC PC-98. It runs on the DRM/KMS console and in an
+ X11 window. It has viewers for text, hex, PDF, docx, xlsx, csv, pptx and
+ images, a PDF menu, tar, zip and LHa archives, and a novel editor for
+ Japanese manuscripts with reading aloud (Open JTalk) for proofreading.
+ .
+ fdtp-pomera-setup makes the optional settings for the King Jim Pomera
+ DM250 with pomera-kernel (Wi-Fi power saving, internal memory mounting,
+ the stock dictionaries).
+
+Package: fdtp
+Architecture: armhf
+Version: 1.22-1
+Priority: optional
+Section: utils
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 27164
+Depends: libc6, libdrm2, libegl1, libexpat1, libfreetype6, libgbm1, libgif7, libgles2, libharfbuzz0b, libjpeg62-turbo, libmupdf25.1, libpng16-16t64, libssl3t64, libuim8, libwebp7, libxcb1, zlib1g, open-jtalk, open-jtalk-mecab-naist-jdic, alsa-utils
+Recommends: zip, unzip, lhasa, dosfstools, libheif1, libheif-plugin-libde265, fonts-noto-cjk, pipewire-bin
+Suggests: uim-mozc | uim-anthy, python3
+Filename: pool/main/f/fdtp/fdtp_1.22-1_armhf.deb
+Size: 18166148
+MD5sum: 412a5bc11b2973711a93971a107a146c
+SHA1: 94f81a075dc962ffb04d9d2e4c9119d4ed0b55f6
+SHA256: 6724fcb60da4a804639dc43a01020caf8262764625d3862c5bbf2d98736dd14d
+SHA512: c34d4e0af4b4fddd0502529e6b6db8a164ee6cbbde7a6225bc4f79daa01ab3ba3aa54e515d2cb9b3eede20fc7b2006013f42bd10866fa8caf65fbc3264b30483
+Description: file manager in the style of FD 3.13, for the Pomera DM250
+ FDTP follows the screens and keys of FD 3.13, the file manager many
+ people used on the NEC PC-98. It runs on the DRM/KMS console and in an
+ X11 window. It has viewers for text, hex, PDF, docx, xlsx, csv, pptx and
+ images, a PDF menu, tar, zip and LHa archives, and a novel editor for
+ Japanese manuscripts with reading aloud (Open JTalk) for proofreading.
+ .
+ fdtp-pomera-setup makes the optional settings for the King Jim Pomera
+ DM250 with pomera-kernel (Wi-Fi power saving, internal memory mounting,
+ the stock dictionaries).
+

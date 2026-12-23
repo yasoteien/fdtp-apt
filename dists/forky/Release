@@ -1,0 +1,24 @@
+Architectures: armhf
+Codename: forky
+Components: main
+Date: Wed, 23 Dec 2026 02:13:41 +0000
+Description: FDTP for Debian 14 (forky) on the Pomera DM250
+Label: fdtp
+Origin: fdtp
+Suite: forky
+MD5Sum:
+ 7ed8c931f87200fc251f3a7ce90f411f             7359 main/binary-armhf/Packages
+ da05bb9c023be10f8f2f22f96f6aba73             1917 main/binary-armhf/Packages.gz
+ 05283ad32b7614db359c15b9aa2a1b9a             1900 main/binary-armhf/Packages.xz
+SHA1:
+ 7cf51d2fe653f6785df1858867937e8c23fece71             7359 main/binary-armhf/Packages
+ fb5395d15a27f5b89ac8818326f8041c61d40d05             1917 main/binary-armhf/Packages.gz
+ 68cb5ee318b969c69dbe7631ddc35fdb17f6efc3             1900 main/binary-armhf/Packages.xz
+SHA256:
+ 122a9cd7e06652dd512fd6b94fe46d912dc301bd90dc400fd853dd89988c2b17             7359 main/binary-armhf/Packages
+ 0490d794fd7bb9659e4db073b7ab3602276a3f5bcd4cd1b0a366af38068bbb8a             1917 main/binary-armhf/Packages.gz
+ a32ae6ec9e38329f3a6b31cc6040c660d5f700e591a9cfcccc4bde18586f53b4             1900 main/binary-armhf/Packages.xz
+SHA512:
+ 5c59de37e06a436b359f052d1b77fc9a641464a9062c119fd25d423f31c85702fc929d7b9de6a75074cdd5248a9c8d03dd1c773cc57ef88ae2c8adc7d9e4cd92             7359 main/binary-armhf/Packages
+ 60e4bb732deadab8236b00fb20ea7d4e32b7712f299218544d60edd80f9d8f3d970720bb72d76c5c1b869daabca4b3466460600f2b39f4b713b788a2c77ff8c3             1917 main/binary-armhf/Packages.gz
+ 386a31aee475e108c37217703390c5f8ff41dcca0c8b153ccb27d3afce7372e42b3399e2c7a858aeb54ebf3d0cc958512204dffc069ef7cb8c54a42d86c4c2bd             1900 main/binary-armhf/Packages.xz
