@@ -1,0 +1,24 @@
+Architectures: armhf
+Codename: stable
+Components: main
+Date: Fri, 01 Jan 2027 09:43:49 +0000
+Description: FDTP, a file manager in the style of FD 3.13, for the Pomera DM250
+Label: fdtp
+Origin: fdtp
+Suite: stable
+MD5Sum:
+ 4031f706fe5ecf6f99dbc781e9d87123             5962 main/binary-armhf/Packages
+ d69ee5da5c141d632bfdc9d626d973b8             1880 main/binary-armhf/Packages.gz
+ 508186f5350a85827fffbccb1011f9b4             1892 main/binary-armhf/Packages.xz
+SHA1:
+ 3f6e0baebacf9c3480c028a51a73088ba54badb0             5962 main/binary-armhf/Packages
+ 1ff2d8184db5d1e106e1b185504c921a4669a81d             1880 main/binary-armhf/Packages.gz
+ 07a546921fdb990df8d699605da59e77454b4d54             1892 main/binary-armhf/Packages.xz
+SHA256:
+ 31f114441584c8c1e6ae4cdea82f9105596b18a156875425288c9d7390f26afd             5962 main/binary-armhf/Packages
+ 365f4c65788ceb3fe47bb1e02361b684d92ce57bbcdb3bef296371aeda1cc734             1880 main/binary-armhf/Packages.gz
+ f82eaffad5fc897f9192096987af9fd8f5c6a16842901eac37a02c97d8510c44             1892 main/binary-armhf/Packages.xz
+SHA512:
+ f00f8b898f09439b9cd5ee84163d0e28ed01f69f223aef1af6f0cadceb55dce99013f16a6bc1fc4e13cacfeec1b956891664334d10d3fd9322234f153cfa2307             5962 main/binary-armhf/Packages
+ 36c5f9056ed52d4255806047ae16768b8dc1880f9ce31e25ba4f45a2300b72cde121cd986143a9fb0b282be813a21badf1707935c2883cad9c9449694fd1cf1d             1880 main/binary-armhf/Packages.gz
+ d4e18e67fa6240a45cc8b515baecad6f978e85c2f41d763f41298cf6a707fada74216e85b5cee653388601ce548eb760ef98e2d311a21c41c9e3f2e1a862e45c             1892 main/binary-armhf/Packages.xz
